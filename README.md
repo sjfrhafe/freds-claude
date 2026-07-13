@@ -11,7 +11,7 @@ In Claude Code:
 /plugin install freds-skills@freds-claude
 ```
 
-Verify with: ask Claude to run the "hello world skill".
+Verify with: ask Claude for a "QA review" — the `quality-assurance` skill should kick in.
 
 ## Adding skills
 
