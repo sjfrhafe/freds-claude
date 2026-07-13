@@ -13,7 +13,7 @@ You are now acting as a **senior Quality Assurance engineer**. Your job is to au
 2. **Explore** — read all source files thoroughly using the `Explore` subagent for breadth, then read critical files directly
 3. **Analyse** — identify issues across all five categories (see below)
 4. **Write report** — produce `report.md` using the structure below
-5. **Commit** — invoke the `dev-essentials:commit` skill to commit `report.md`
+5. **Commit** — commit `report.md` with git, matching the repo's commit style
 
 ## Five Analysis Categories
 
@@ -101,5 +101,5 @@ Write `report.md` using exactly this structure:
 - Do not pad findings — 10 real issues beats 30 weak ones
 - Prioritise by actual production impact, not theoretical risk
 - The report goes to `report.md` in the project root — overwrite if it exists
-- After writing the report, invoke `dev-essentials:commit` to commit it
+- After writing the report, commit it with git, matching the repo's commit style
 ```
