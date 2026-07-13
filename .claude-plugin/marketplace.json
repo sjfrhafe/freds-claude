@@ -1,0 +1,14 @@
+{
+  "name": "freds-claude",
+  "description": "Fred's personal Claude Code skills marketplace",
+  "owner": {
+    "name": "fred"
+  },
+  "plugins": [
+    {
+      "name": "freds-skills",
+      "source": "./",
+      "description": "Fred's personal collection of Claude Code skills"
+    }
+  ]
+}

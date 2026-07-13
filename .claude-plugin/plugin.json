@@ -1,0 +1,6 @@
+{
+  "name": "freds-skills",
+  "description": "Fred's personal collection of Claude Code skills",
+  "author": { "name": "fred" },
+  "version": "0.1.0"
+}
