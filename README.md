@@ -13,10 +13,6 @@ In Claude Code:
 
 Verify with: ask Claude for a "QA review" — the `quality-assurance` skill should kick in.
 
-## Adding skills
-
-Drop a new folder under `skills/` containing a `SKILL.md` with `name` and `description` frontmatter. That's it.
-
 ## Recommendations
 
 Skills from others that I can recommend:
